@@ -1,0 +1,11 @@
+.*
+!.gitignore
+!.gitattributes
+!.editorconfig
+!.github/
+__pycache__/
+*.pyc
+*.pyo
+*.zip
+~$*
+package/
